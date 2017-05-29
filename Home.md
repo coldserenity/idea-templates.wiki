@@ -6,9 +6,10 @@ $clazz$ = className()
 # Log debug method start
 `LOG.debug("In $methodName$($GROOVY_P_NAMES$)", $GROOVY_P_VALUES$);`
 
-$GROOVY_P_NAMES$ = groovyScript("_1.collect { it + '={}' }.join(', ')",methodParameters())
-
-$GROOVY_P_VALUES$ = groovyScript("_1.collect { it }.join(', ')",methodParameters())
+* $methodName$ = methodName()
+* $GROOVY_P_NAMES$ = groovyScript("_1.collect { it + '={}' }.join(', ')",methodParameters())
+* $GROOVY_P_VALUES$ = groovyScript("_1.collect { it }.join(', ')",methodParameters())
 
 # Log debug method end
-`LOG.debug("Out $MethodName$(). Took {} ms", System.currentTimeMillis() - start);`
+`LOG.debug("Out $methodName$(). Took {} ms", System.currentTimeMillis() - start);
+* $methodName$ = methodName()
